@@ -1,0 +1,1 @@
+# This lab is just a practice to manipulate the DOM as a part of the per scholas program
